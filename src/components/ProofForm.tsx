@@ -1,4 +1,5 @@
 import {useState} from "react";
+import type {SubmitEvent} from "react";
 
 type FormProof = {
     onAdd: (title: string, client: string) => void

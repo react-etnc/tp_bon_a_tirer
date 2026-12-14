@@ -6,10 +6,8 @@ type ProofPageProps = {
 }
 
 export default function ProofPage(props: ProofPageProps) {
-    // useParams donne du texte ("101") : on le convertit en nombre pour le comparer à id
     const {id} = useParams();
     const epreuve = props.listeEpreuve.find((proof) => proof.id === Number(id));
-
     if (epreuve === undefined) {
         return (
             <section className="detail">

@@ -30,7 +30,6 @@ export default function RegisterPage(props: RegisterPageProps) {
         return nomOk && statutOk;
     })
 
-
     return (
         <>
             <h2>Registre des épreuves</h2>
